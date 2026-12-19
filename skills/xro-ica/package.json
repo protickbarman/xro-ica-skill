@@ -1,0 +1,19 @@
+{
+  "name": "xro-ica",
+  "version": "2.1.0",
+  "private": true,
+  "description": "XRO ICA — Instagram Technical Intelligence, Live Validation and Node.js Application Engineering Master Skill",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "bundle-inventory": "node tools/bundle-inventory.js",
+    "har-analyze": "node tools/har-analyzer.js",
+    "dependency-analyze": "node tools/dependency-analyzer.js",
+    "schema-extract": "node tools/schema-extractor.js",
+    "project-audit": "node tools/project-audit.js",
+    "live-check": "node tools/live-smoke-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "project": "XRO ICA",
+  "version": "1.0.0",
+  "mission": "Instagram technical research and intelligence for evidence-led understanding and Node.js API implementation mapping",
+  "scope": ["source analysis", "module architecture", "request/response analysis", "runtime and session research", "implementation mapping"],
+  "excluded_assets": ["user's original API project archive", "Instagram/Meta source bundle archives", "credentials", "raw private captures"],
+  "current_question": null,
+  "last_updated": null
+}

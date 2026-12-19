@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "XRO ICA Research Finding",
+  "type": "object",
+  "required": ["id", "claim", "status", "confidence", "source_refs", "limitations"],
+  "properties": {
+    "id": {"type": "string"},
+    "claim": {"type": "string"},
+    "status": {"enum": ["VERIFIED", "INFERRED", "UNVERIFIED", "CONFLICTED", "UNKNOWN"]},
+    "confidence": {"enum": ["high", "medium", "low"]},
+    "source_refs": {"type": "array", "items": {"type": "object"}},
+    "observed_at": {"type": "string"},
+    "version": {"type": ["string", "null"]},
+    "reasoning": {"type": "string"},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "related_ids": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

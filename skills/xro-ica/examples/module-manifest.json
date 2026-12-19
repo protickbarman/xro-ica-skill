@@ -1,0 +1,7 @@
+{
+  "modules": [
+    {"id": "transport", "file": "src/core/transport.js", "exports": ["send"], "dependencies": ["cookie-store"]},
+    {"id": "cookie-store", "file": "src/core/cookie-store.js", "exports": ["get", "set"], "dependencies": []},
+    {"id": "session", "file": "src/core/session.js", "exports": ["restore"], "dependencies": ["cookie-store", "transport"]}
+  ]
+}
